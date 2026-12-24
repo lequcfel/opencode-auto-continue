@@ -1,0 +1,15 @@
+{
+  "name": "opencode-auto-continue",
+  "version": "0.2.0",
+  "description": "OpenCode V2 plugin that auto-sends a continuation prompt when top-level sessions finish, with start/stop commands",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "auto-continue"
+  ],
+  "license": "MIT"
+}
